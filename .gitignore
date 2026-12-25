@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env
+.vscode/
+
+# Original Cricsheet JSON files are retained locally but excluded from Git.
+dataset/*.json
